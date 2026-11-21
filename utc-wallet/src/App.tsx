@@ -6,7 +6,7 @@ import { LineChart, Line, ResponsiveContainer, YAxis } from 'recharts'
 import { NAV, PRODUCTS, PAGES, FAQ, Info } from './data'
 import { useCoins, useTitle, usd, Coin } from './hooks'
 
-const Logo = () => <Link to="/" className="flex items-center gap-2 text-xl font-bold text-white"><span className="grad grid h-8 w-8 place-items-center rounded-lg text-sm">U</span>UTC Wallet</Link>
+const Logo = () => <Link to="/" className="flex items-center gap-2 text-xl font-bold text-white"><img src={`${import.meta.env.BASE_URL}utc-logo.png`} alt="" aria-hidden="true" className="h-10 w-10 rounded-lg object-cover" /><span>UTC Wallet</span></Link>
 
 function Nav() {
   const [open, setOpen] = useState(false); const [dd, setDd] = useState(false)
